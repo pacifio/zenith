@@ -1,0 +1,12 @@
+[package]
+name = "zn-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber = { workspace = true, features = ["env-filter"] }
+zn-bridge = { version = "0.1.0", path = "../zn-bridge" }
+zn-engine = { version = "0.1.0", path = "../zn-engine" }
+zn-ui = { version = "0.1.0", path = "../zn-ui" }

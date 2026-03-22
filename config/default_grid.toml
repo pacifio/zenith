@@ -1,0 +1,15 @@
+[grid]
+key = "C"
+scale = "major"
+octave = 4
+rows = 3
+cols = 4
+
+[grid.row_types]
+0 = "seventh"
+1 = "triad"
+2 = "extended"
+
+# Manual overrides for specific cells (optional)
+# [grid.overrides]
+# "0,3" = { label = "B", notes = [59, 62, 66] }

@@ -1,0 +1,11 @@
+[package]
+name = "zn-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow.workspace = true
+cpal.workspace = true
+crossbeam.workspace = true
+serde = { workspace = true, features = ["derive"] }
+tracing.workspace = true

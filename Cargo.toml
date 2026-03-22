@@ -1,0 +1,33 @@
+[workspace]
+members = [
+    "crates/zn-engine",
+    "crates/zn-bridge",
+    "crates/zn-ui",
+    "crates/zn-app",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+cpal = "0.17"
+serde = { version = "1", features = ["derive"] }
+rmp-serde = "1"
+egui = "0.33"
+eframe = { version = "0.33", default-features = false, features = ["glow", "default_fonts"] }
+crossbeam = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"
+thiserror = "2"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"

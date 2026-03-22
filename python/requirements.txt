@@ -1,0 +1,4 @@
+mediapipe>=0.10.9
+opencv-python>=4.9
+msgpack>=1.0
+numpy>=1.26

@@ -1,0 +1,17 @@
+[preset]
+name = "Lead Synth"
+waveform = "square"
+
+[envelope]
+attack = 0.01
+decay = 0.2
+sustain = 0.5
+release = 0.3
+
+[effects]
+filter_cutoff = 5000.0
+filter_resonance = 0.6
+delay_ms = 300.0
+delay_feedback = 0.4
+delay_mix = 0.25
+reverb_mix = 0.15

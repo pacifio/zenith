@@ -1,0 +1,28 @@
+# Rust
+/target
+Cargo.lock
+
+# Python
+python/.venv
+__pycache__
+*.pyc
+*.egg-info
+
+# ML models (downloaded at runtime)
+models/
+
+# macOS
+.DS_Store
+
+# Audio recordings
+*.wav
+recorded_gestures.msgpack
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude
+.claude/
